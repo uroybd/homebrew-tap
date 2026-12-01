@@ -1,30 +1,30 @@
 class Meghnaad < Formula
   desc "Meghnaad in the terminal: a TUI around the real Taskwarrior task"
   homepage "https://github.com/uroybd/Meghnaad"
-  version "0.9.8"
+  version "0.9.9"
   license "MIT"
 
   depends_on "task"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/uroybd/Meghnaad/releases/download/v0.9.8/meghnaad-0.9.8-aarch64-apple-darwin.tar.gz"
-      sha256 "daf070b42af2b23cb7a63273ee5de1c9cba5cc12786774e4aec81af92a0880c3"
+      url "https://github.com/uroybd/Meghnaad/releases/download/v0.9.9/meghnaad-0.9.9-aarch64-apple-darwin.tar.gz"
+      sha256 "de46c966b83bd91250e238db8eb314eb236f5b34db38ecb1259a6f010f763f9c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/uroybd/Meghnaad/releases/download/v0.9.8/meghnaad-0.9.8-x86_64-apple-darwin.tar.gz"
-      sha256 "9b7e465b88cd4f040281e34857e1ec05711bae31394961e096c47e16aa7149bf"
+      url "https://github.com/uroybd/Meghnaad/releases/download/v0.9.9/meghnaad-0.9.9-x86_64-apple-darwin.tar.gz"
+      sha256 "be5577a413e5c0539d48729f7c6dec977b8aa05675d80e898a74331165ab0f7f"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/uroybd/Meghnaad/releases/download/v0.9.8/meghnaad-0.9.8-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "098a7b1f3615c3bdb87fdb68a6f67076d9e9c6f64af2fafdca8affa7841e7741"
+      url "https://github.com/uroybd/Meghnaad/releases/download/v0.9.9/meghnaad-0.9.9-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "5065134226df54c9f387d2ddb43231d78b62420d28d15d7a416d27baa4786e75"
     end
     if Hardware::CPU.arm?
-      url "https://github.com/uroybd/Meghnaad/releases/download/v0.9.8/meghnaad-0.9.8-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "4ba1e041793750cd712251ca989035a779b4aacce6a886915e88c8f6b44b3bc9"
+      url "https://github.com/uroybd/Meghnaad/releases/download/v0.9.9/meghnaad-0.9.9-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "5ab07862215db6aaed906c02b1dc4bb65962917fdb07e3eae1b99a712e9fd1e9"
     end
   end
 
@@ -38,7 +38,7 @@ class Meghnaad < Formula
       Run meghnaad: it works on the tasks task reads. Its task commands are kept in
       settings.json in $MEGHNAAD_CONFIG_DIR, else ~/.config/meghnaad.
       meghnaad-tui, its old name, still runs it for now.
-      How it works: https://github.com/uroybd/Meghnaad/blob/v0.9.8/docs/terminal.md
+      How it works: https://github.com/uroybd/Meghnaad/blob/v0.9.9/docs/terminal.md
     EOS
   end
 
