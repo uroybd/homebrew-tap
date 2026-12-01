@@ -1,28 +1,28 @@
 class MeghnaadHook < Formula
   desc "Your Meghnaad Lua hooks script, as hooks for the real Taskwarrior task"
   homepage "https://github.com/uroybd/Meghnaad"
-  version "0.9.6"
+  version "0.9.7"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/uroybd/Meghnaad/releases/download/v0.9.6/meghnaad-hook-0.9.6-aarch64-apple-darwin.tar.gz"
-      sha256 "af9495194365d3611315f5ebd6dab20ec3a3461889dba9d166333637425662ca"
+      url "https://github.com/uroybd/Meghnaad/releases/download/v0.9.7/meghnaad-hook-0.9.7-aarch64-apple-darwin.tar.gz"
+      sha256 "26bd92a9c0f3342bf6f0300243e2a928c0b424b8ce2f69fa01f63134274ca5c4"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/uroybd/Meghnaad/releases/download/v0.9.6/meghnaad-hook-0.9.6-x86_64-apple-darwin.tar.gz"
-      sha256 "d5c3f2fc9422a117ad8710d4b1401ca1b1e515067284f929e89e5a3c261854ce"
+      url "https://github.com/uroybd/Meghnaad/releases/download/v0.9.7/meghnaad-hook-0.9.7-x86_64-apple-darwin.tar.gz"
+      sha256 "6da2c78f8ddd6e871767ed3f9e80eb4d3592d153708284c4fb4136606cd3b74e"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/uroybd/Meghnaad/releases/download/v0.9.6/meghnaad-hook-0.9.6-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "6d34dfc2dfc1ac400ddaed30edee5ec1ed3ff1ed6207a7ab0824d4deb5891f18"
+      url "https://github.com/uroybd/Meghnaad/releases/download/v0.9.7/meghnaad-hook-0.9.7-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "b4ed676704a457a163bdcd411b1d073ef52da99bf3b7c19f8855a46fd8c951bd"
     end
     if Hardware::CPU.arm?
-      url "https://github.com/uroybd/Meghnaad/releases/download/v0.9.6/meghnaad-hook-0.9.6-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "d5a26e165a88df33765c61e50a3f820f68ec38c9f0e991d15446e5df8a1378ce"
+      url "https://github.com/uroybd/Meghnaad/releases/download/v0.9.7/meghnaad-hook-0.9.7-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "729f21446bc50b5524986d5e33fdebb48e18c4876ad7fd5f1386720d15167160"
     end
   end
 
@@ -35,7 +35,7 @@ class MeghnaadHook < Formula
       Point task at your script, once (and again when it defines a hook it did not before):
         meghnaad-hook check ~/hooks.lua
         meghnaad-hook install ~/hooks.lua
-      How it works: https://github.com/uroybd/Meghnaad/blob/v0.9.6/docs/using/hooks.md#the-same-script-with-the-real-task
+      How it works: https://github.com/uroybd/Meghnaad/blob/v0.9.7/docs/using/hooks.md#the-same-script-with-the-real-task
     EOS
   end
 
